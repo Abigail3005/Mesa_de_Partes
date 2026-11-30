@@ -3,7 +3,7 @@ using System;
 
 namespace BibliotecaMesaPartes
 {
-    public static class ValidacionDNI
+    public static class Usuario
     {
         // VALIDAR DNI
         public static bool EsDniValido(string dni)

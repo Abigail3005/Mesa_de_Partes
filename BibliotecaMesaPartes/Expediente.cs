@@ -69,13 +69,13 @@ namespace BibliotecaMesaPartes
                     Console.Write("     Ingrese DNI del remitente (8 digitos): ");
                     Console.ForegroundColor = ConsoleColor.White;
                     dniIngresado = Console.ReadLine();
-                    if (!ValidacionDNI.EsDniValido(dniIngresado))
+                    if (!Usuario.EsDniValido(dniIngresado))
                     {
                         Console.ForegroundColor = ConsoleColor.Red;
                         Console.WriteLine("     DNI invalido. Debe contener exactamente 8 numeros.");
                         Console.ResetColor();
                     }
-                } while (!ValidacionDNI.EsDniValido(dniIngresado));
+                } while (!Usuario.EsDniValido(dniIngresado));
             // INGRESAR NOMBRE
             do
                 {
@@ -402,7 +402,7 @@ namespace BibliotecaMesaPartes
                 dniBuscado = (Console.ReadLine() ?? "").Trim();
 
                 // VALIDAR DNI
-                if (!ValidacionDNI.EsDniValido(dniBuscado))
+                if (!Usuario.EsDniValido(dniBuscado))
                 {
                     Console.ForegroundColor = ConsoleColor.Red;
                     Console.WriteLine("     DNI inválido. Debe contener exactamente 8 digitos.");
